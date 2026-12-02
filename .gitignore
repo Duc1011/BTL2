@@ -1,0 +1,10 @@
+﻿/target/
+/build/
+/dist/
+/Bao_cao/
+/nbproject/private/
+/database/*.sql
+!/database/Setup_Database.sql
+!/database/TaoBang.sql
+!/database/function.sql
+!/database/tryvan_thu tuc.sql
